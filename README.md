@@ -1,0 +1,2 @@
+# AI_stuff
+Exercises
