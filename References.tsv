@@ -1,0 +1,82 @@
+ID	Title	URL
+R1	Google for Developers, Developer documentation style guide: Procedures	https://developers.google.com/style/procedures
+R2	Microsoft Learn, Writing step-by-step instructions	https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions
+R3	NIST, AI Risk Management Framework: Generative Artificial Intelligence Profile (NIST AI 600-1), section 2.2	https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.600-1.pdf
+R4	OpenAI, Prompt engineering best practices for ChatGPT	https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+R5	Claude Help Center, What are projects?	https://support.claude.com/en/articles/9517075-what-are-projects
+R6	Google, Attach and analyse files in Gemini Apps	https://support.google.com/gemini/answer/14903178
+R7	Google, Gemini Notebook frequently asked questions	https://support.google.com/gemininotebook/answer/16269187
+R8	Microsoft Support, Draft and add content with Copilot in Word	https://support.microsoft.com/en-us/word/copilot/draft-and-add-content-with-copilot-in-word
+R9	GitHub Docs, Application card: GitHub Copilot Chat	https://docs.github.com/en/copilot/responsible-use/chat
+R10	OpenAI, Data controls in ChatGPT	https://help.openai.com/en/articles/7730893-data-controls-in-chatgpt
+R11	Google, Gemini Apps Privacy Hub	https://support.google.com/gemini/answer/13594961
+R12	OpenAI, Prompt engineering best practices for ChatGPT	https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+R13	Anthropic, How can I create and manage projects?	https://support.claude.com/en/articles/9519177-how-can-i-create-and-manage-projects
+R14	Google, Attach and analyze files in Gemini Apps	https://support.google.com/gemini/answer/14903178
+R15	Google, View related sources from Gemini Apps	https://support.google.com/gemini/answer/14143489
+R16	Google, Learn about responses from Gemini Apps	https://support.google.com/gemini/answer/16279220
+R17	Google for Developers, Developer documentation style guide: Procedures	https://developers.google.com/style/procedures
+R18	Microsoft Learn, Writing step-by-step instructions	https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions
+R19	Google, Create a notebook in Gemini Notebook	https://support.google.com/gemininotebook/answer/16206563
+R20	Google, Add or discover new sources for your notebook	https://support.google.com/gemininotebook/answer/16215270
+R21	Google, Use chat in Gemini Notebook	https://support.google.com/gemininotebook/answer/16179559
+R22	Google, Gemini Notebook frequently asked questions	https://support.google.com/gemininotebook/answer/16269187
+R23	Google, Create and add notes in Gemini Notebook	https://support.google.com/gemininotebook/answer/16262519
+R24	Microsoft Support, Edit content and rewrite	https://support.microsoft.com/en-au/word/copilot/edit-rewrite-content
+R25	Visual Studio Code, Set up GitHub Copilot in VS Code	https://code.visualstudio.com/docs/setup/copilot/
+R26	Visual Studio Code, Add context to chat	https://code.visualstudio.com/docs/chat/copilot-chat-context
+R27	Visual Studio Code, AI smart actions in Visual Studio Code	https://code.visualstudio.com/docs/editing/copilot-smart-actions
+R28	GitHub Docs, Best practices for using GitHub Copilot	https://docs.github.com/en/copilot/get-started/best-practices
+R29	Perplexity Help, What is Pro Search?	https://www.perplexity.ai/help-center/en/articles/10352903-what-is-pro-search
+R30	Grammarly Support, Grammarly for Windows and Grammarly for Mac user guide	https://support.grammarly.com/hc/en-us/articles/4412816078349-Grammarly-for-Windows-and-Grammarly-for-Mac-user-guide
+R31	Mermaid, Flowchart syntax	https://mermaid.js.org/syntax/flowchart.html
+R32	Microsoft Learn, RAG chunk enrichment phase	https://learn.microsoft.com/en-us/azure/architecture/ai-ml/guide/rag/rag-enrichment-phase
+R33	Visual Studio Code, Markdown and Visual Studio Code	https://code.visualstudio.com/docs/languages/markdown
+R34	Git, git-switch documentation	https://git-scm.com/docs/git-switch
+R35	Git, git-diff documentation	https://git-scm.com/docs/git-diff
+R36	GitHub Docs, Quickstart for pull requests	https://docs.github.com/en/pull-requests/get-started/pull-request-quickstart
+R37	Vale, BasedOnStyles and configuration	https://docs.vale.sh/keys/basedonstyles
+R38	GitHub Docs, Quickstart for GitHub Actions	https://docs.github.com/en/actions/get-started/quickstart
+R39	OpenAI, Prompt engineering best practices for ChatGPT	https://help.openai.com/en/articles/10032626-prompt-engineering-best-practices-for-chatgpt
+R40	Diátaxis, Start here — Diátaxis in five minutes	https://www.diataxis.fr/start-here/
+R41	Google for Developers, Procedures	https://developers.google.com/style/procedures
+R42	Microsoft Learn, Writing step-by-step instructions	https://learn.microsoft.com/en-us/style-guide/procedures-instructions/writing-step-by-step-instructions/
+R43	GitLab Docs, Troubleshooting topic type	https://docs.gitlab.com/development/documentation/topic_types/troubleshooting/
+R44	Google, Create a notebook in Gemini Notebook	https://support.google.com/gemininotebook/answer/16206563
+R45	Google, Use chat in Gemini Notebook	https://support.google.com/gemininotebook/answer/16179559
+R46	GitHub Docs, Release note content type	https://docs.github.com/en/contributing/style-guide-and-content-model/release-note-content-type
+R47	GitHub Docs, Best practices for GitHub Docs	https://docs.github.com/en/contributing/writing-for-github-docs/best-practices-for-github-docs
+R48	llms.txt proposal	https://llmstxt.org/
+R49	Google Search Central, Optimizing for generative AI features	https://developers.google.com/search/docs/fundamentals/ai-optimization-guide
+R50	AGENTS.md, Open format for agent instructions	https://agents.md/
+R51	Model Context Protocol, Introduction	https://modelcontextprotocol.io/docs/2026-07-28/getting-started/intro
+R52	Microsoft Foundry, RAG evaluators	https://learn.microsoft.com/en-us/azure/foundry/concepts/evaluation-evaluators/rag-evaluators
+R53	IETF, RFC 9110: HTTP Semantics (sections 11.6.1, 15.5.2)	https://www.rfc-editor.org/info/rfc9110/
+R54	curl, command-line manual	https://curl.se/docs/manpage.html
+R55	OpenAPI Initiative, Specification 3.0.3	https://spec.openapis.org/oas/v3.0.3.html
+R56	Swagger Editor, official documentation	https://swagger.io/docs/open-source-tools/swagger-editor/
+R57	Postman, Import data	https://learning.postman.com/docs/getting-started/importing-and-exporting/importing-data/
+R58	Postman, Variables	https://learning.postman.com/docs/use/send-requests/variables/variables/
+R59	Postman, Test response data	https://learning.postman.com/docs/tests-and-scripts/write-scripts/test-scripts/
+R60	Postman, Desktop Agent	https://learning.postman.com/docs/getting-started/basics/about-postman-agent/
+R61	Mermaid, Flowchart syntax	https://mermaid.js.org/syntax/flowchart.html
+R62	Mermaid, Sequence diagram syntax	https://mermaid.js.org/syntax/sequenceDiagram.html
+R63	W3C WAI, Images tutorial	https://www.w3.org/WAI/tutorials/images/
+R64	W3C WAI, Complex images	https://www.w3.org/WAI/tutorials/images/complex/
+R65	Microsoft, Markdown and Visual Studio Code	https://code.visualstudio.com/docs/languages/markdown
+R66	GitHub, Basic writing and formatting syntax	https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax
+R67	Git, git-switch	https://git-scm.com/docs/git-switch
+R68	Git, git-diff	https://git-scm.com/docs/git-diff
+R69	GitHub, Creating a pull request	https://docs.github.com/en/pull-requests/how-tos/create-pull-requests/creating-a-pull-request
+R70	GitHub, Reviewing proposed changes in a pull request	https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-proposed-changes-in-a-pull-request
+R71	Redocly, Add OpenAPI descriptions	https://redocly.com/docs/platform/content/api-docs/add-openapi-docs
+R72	Scalar, OpenAPI documentation and MCP	https://scalar.com/solutions/openapi-documentation/index
+R73	Mintlify, API reference	https://www.mintlify.com/use-cases/api-reference
+R74	Microsoft Foundry, Connect OpenAPI tools to agents	https://learn.microsoft.com/en-us/azure/ai-foundry/agents/how-to/tools/openapi
+R75	n8n, Manual Trigger node	https://docs.n8n.io/integrations/builtin/core-nodes/n8n-nodes-base.manualworkflowtrigger/
+R76	n8n, Code node documentation	https://github.com/n8n-io/n8n-docs/blob/main/docs/integrations/builtin/core-nodes/n8n-nodes-base.code/README.md
+R77	n8n, Working with nodes and error behavior	https://github.com/n8n-io/n8n-docs/blob/main/docs/build/understand-workflows/workflow-components/work-with-nodes.md
+R78	Vale, Introduction and documentation	https://docs.vale.sh/
+R79	GitHub Docs, Workflow syntax for GitHub Actions	https://docs.github.com/en/actions/reference/workflows-and-actions/workflow-syntax
+R80	Google Help, Add or discover new notebook sources	https://support.google.com/gemininotebook/answer/16215270
+R81	Google Help, Notebook frequently asked questions	https://support.google.com/gemininotebook/answer/16269187

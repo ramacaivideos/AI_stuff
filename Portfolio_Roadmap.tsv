@@ -1,0 +1,13 @@
+Project / milestone	Where	Core deliverable	Job skill demonstrated
+Foundation	Part I (Ch. 1–5)	Bounded master prompt, fact sheet, first AI review record	Audience analysis, privacy, evidence-first prompting
+Tooling starter	Part II (Ch. 6–12)	Multi-tool drafts, local RAG chunk evaluation, first Git diff	Tool selection, RAG readiness, basic Docs-as-Code
+P01: Discovery plan	Part III (Ch. 13)	Audience brief, task inventory, Diátaxis map, llms.txt, AGENTS.md	Information architecture, agent discoverability
+P02: User manual	Part III (Ch. 14)	Four role-based pages, draft audit, walkthrough, microcopy/video script	Task-based writing, technical audit, onboarding
+P03: Support package	Part III (Ch. 15–16)	Access SOP, KB article, troubleshooting, FAQs, CSV check, metrics plan	Support enablement, root-cause discipline, doc measurement
+P04: Release handoff	Part III (Ch. 17)	v1.1 release notes, changelog, traceability and page-impact matrix	Change communication, cross-doc maintenance
+P05: API doc pack	Part IV (Ch. 18–20)	First request, GET /v1/tasks/{taskId}, OpenAPI 3.0.3, Postman, 5-case tests	REST API documentation, OpenAPI review, HTTP testing
+P06: Visual pack	Part IV (Ch. 21–22)	Mermaid status flowchart, API sequence, alt text, screenshot register	Diagram-as-Code, accessibility, provenance
+P07: Docs-as-Code PR	Part IV (Ch. 23–24)	Markdown docs, link/fence check, branch fix, diff and PR description	Git collaboration, version control, peer review
+P08: Draft automation	Part V (Ch. 25)	Draft-only n8n/JS workflow, positive/negative fixtures, run log, human review	Safe automation, failure-first validation
+P09: Grounded KB	Part V (Ch. 27)	Versioned inventory, seven-query scores, stale-source retirement, escalation note	AI knowledge management, citation audit, corpus hygiene
+P10: Capstone & ops	Part V (Ch. 26, 28–30)	v1.1 release candidate, Vale/CI gates, traceability, case studies, 30-day tracker	Governance, cross-doc integrity, career readiness
